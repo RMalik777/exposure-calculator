@@ -7,5 +7,11 @@ allowBuilds:
 permissions:
   "@tanstack/devtools-vite":
     skills: true
+  '@tanstack/react-router':
+    skills: [react-router, router-query]
   "@tanstack/react-start":
     skills: true
+skills:
+  dirs:
+    - .agents/skills
+    - .claude/skills
